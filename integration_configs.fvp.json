@@ -1,0 +1,56 @@
+{
+  "id": "proj_1748772000000",
+  "name": "Dual-Satellite Integration Configurations",
+  "savedAt": "2026-06-01T12:00:00.000Z",
+  "fairing": {
+    "name": "Falcon 9 5.2m",
+    "points": [
+      { "height": 0,    "radius": 2.3 },
+      { "height": 5.5,  "radius": 2.3 },
+      { "height": 8.5,  "radius": 1.4 },
+      { "height": 10.2, "radius": 0.5 },
+      { "height": 11.0, "radius": 0.1 }
+    ],
+    "wallThickness": 0.08,
+    "visible": true,
+    "segments": 64
+  },
+  "shapes": [
+    { "id":"c01_f",  "type":"frustum",  "label":"Payload Adapter",              "position":[0,0.10,0], "rotation":[0,0,0], "dimensions":{"radiusBottom":0.6,"radiusTop":0.3,"height":0.20}, "color":"#ff922b", "mass":null, "notes":"", "visible":true },
+    { "id":"c01_s1", "type":"cylinder", "label":"Sep. System (lower)",           "position":[0,0.25,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c01_b1", "type":"box",      "label":"Capella Whitney (lower)",       "position":[0,0.60,0], "rotation":[0,0,0], "dimensions":{"width":0.80,"height":0.60,"depth":0.80},          "color":"#4a9eff", "mass":null, "notes":"", "visible":true },
+    { "id":"c01_s2", "type":"cylinder", "label":"Sep. System (upper)",           "position":[0,0.95,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c01_b2", "type":"box",      "label":"Capella Whitney (upper)",       "position":[0,1.30,0], "rotation":[0,0,0], "dimensions":{"width":0.80,"height":0.60,"depth":0.80},          "color":"#4a9eff", "mass":null, "notes":"", "visible":true },
+
+    { "id":"c02_f",  "type":"frustum",  "label":"Payload Adapter",              "position":[0,0.10,0], "rotation":[0,0,0], "dimensions":{"radiusBottom":0.6,"radiusTop":0.3,"height":0.20}, "color":"#ff922b", "mass":null, "notes":"", "visible":true },
+    { "id":"c02_s1", "type":"cylinder", "label":"Sep. System (lower)",           "position":[0,0.25,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c02_b1", "type":"box",      "label":"ICEYE Gen2 (lower)",            "position":[0,0.75,0], "rotation":[0,0,0], "dimensions":{"width":0.60,"height":0.90,"depth":0.40},          "color":"#ff6b6b", "mass":null, "notes":"", "visible":true },
+    { "id":"c02_s2", "type":"cylinder", "label":"Sep. System (upper)",           "position":[0,1.25,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c02_b2", "type":"box",      "label":"ICEYE Gen2 (upper)",            "position":[0,1.75,0], "rotation":[0,0,0], "dimensions":{"width":0.60,"height":0.90,"depth":0.40},          "color":"#ff6b6b", "mass":null, "notes":"", "visible":true },
+
+    { "id":"c03_f",  "type":"frustum",  "label":"Payload Adapter",              "position":[0,0.10,0], "rotation":[0,0,0], "dimensions":{"radiusBottom":0.6,"radiusTop":0.3,"height":0.20}, "color":"#ff922b", "mass":null, "notes":"", "visible":true },
+    { "id":"c03_s1", "type":"cylinder", "label":"Sep. System (lower)",           "position":[0,0.25,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c03_b1", "type":"box",      "label":"Synspective StriX (lower)",     "position":[0,0.75,0], "rotation":[0,0,0], "dimensions":{"width":0.80,"height":0.90,"depth":0.80},          "color":"#51cf66", "mass":null, "notes":"", "visible":true },
+    { "id":"c03_s2", "type":"cylinder", "label":"Sep. System (upper)",           "position":[0,1.25,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c03_b2", "type":"box",      "label":"Synspective StriX (upper)",     "position":[0,1.75,0], "rotation":[0,0,0], "dimensions":{"width":0.80,"height":0.90,"depth":0.80},          "color":"#51cf66", "mass":null, "notes":"", "visible":true },
+
+    { "id":"c04_f",  "type":"frustum",  "label":"Payload Adapter",              "position":[0,0.10,0], "rotation":[0,0,0], "dimensions":{"radiusBottom":0.6,"radiusTop":0.3,"height":0.20}, "color":"#ff922b", "mass":null, "notes":"", "visible":true },
+    { "id":"c04_s1", "type":"cylinder", "label":"Sep. System (lower)",           "position":[0,0.25,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c04_b1", "type":"box",      "label":"AxelSpace GRUS-1 (lower)",      "position":[0,0.70,0], "rotation":[0,0,0], "dimensions":{"width":0.60,"height":0.80,"depth":0.60},          "color":"#ffd43b", "mass":null, "notes":"", "visible":true },
+    { "id":"c04_s2", "type":"cylinder", "label":"Sep. System (upper)",           "position":[0,1.15,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c04_b2", "type":"box",      "label":"AxelSpace GRUS-1 (upper)",      "position":[0,1.60,0], "rotation":[0,0,0], "dimensions":{"width":0.60,"height":0.80,"depth":0.60},          "color":"#ffd43b", "mass":null, "notes":"", "visible":true },
+
+    { "id":"c05_f",  "type":"frustum",  "label":"Payload Adapter",              "position":[0,0.10,0], "rotation":[0,0,0], "dimensions":{"radiusBottom":0.6,"radiusTop":0.3,"height":0.20}, "color":"#ff922b", "mass":null, "notes":"", "visible":true },
+    { "id":"c05_s1", "type":"cylinder", "label":"Sep. System (lower)",           "position":[0,0.25,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c05_b1", "type":"box",      "label":"PlanetLabs SkySat-C (lower)",  "position":[0,0.70,0], "rotation":[0,0,0], "dimensions":{"width":0.60,"height":0.80,"depth":0.60},          "color":"#cc5de8", "mass":null, "notes":"", "visible":true },
+    { "id":"c05_s2", "type":"cylinder", "label":"Sep. System (upper)",           "position":[0,1.15,0], "rotation":[0,0,0], "dimensions":{"radius":0.3,"height":0.10},                       "color":"#20c997", "mass":null, "notes":"", "visible":true },
+    { "id":"c05_b2", "type":"box",      "label":"PlanetLabs SkySat-C (upper)",  "position":[0,1.60,0], "rotation":[0,0,0], "dimensions":{"width":0.60,"height":0.80,"depth":0.60},          "color":"#cc5de8", "mass":null, "notes":"", "visible":true }
+  ],
+  "groups": [
+    { "id":"g01", "name":"Dual Whitney",     "shapeIds":["c01_f","c01_s1","c01_b1","c01_s2","c01_b2"], "visible":true  },
+    { "id":"g02", "name":"Dual ICEYE Gen2",  "shapeIds":["c02_f","c02_s1","c02_b1","c02_s2","c02_b2"], "visible":false },
+    { "id":"g03", "name":"Dual StriX",       "shapeIds":["c03_f","c03_s1","c03_b1","c03_s2","c03_b2"], "visible":false },
+    { "id":"g04", "name":"Dual GRUS-1",      "shapeIds":["c04_f","c04_s1","c04_b1","c04_s2","c04_b2"], "visible":false },
+    { "id":"g05", "name":"Dual SkySat-C",    "shapeIds":["c05_f","c05_s1","c05_b1","c05_s2","c05_b2"], "visible":false }
+  ]
+}
